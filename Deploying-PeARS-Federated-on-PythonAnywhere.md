@@ -54,3 +54,9 @@ Then, open the *\_\_init\_\_.py* file and make sure to replace all instances of 
 
 * Upload an image with your logo at *app/static/assets/*.
 
+* Set yourself as admin for this instance. From the Command Line Interface, do:
+
+```
+flask admin <your chosen username>
+```
+
