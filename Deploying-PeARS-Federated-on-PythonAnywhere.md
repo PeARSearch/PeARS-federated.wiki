@@ -48,7 +48,7 @@ cd app
 mv __init_for_pythonanywhere__.py __init__.py
 ```
 
-Then, open the *\_\_init\_\_.py* file and make sure to replace all instances of <your\_username> with your Python Anywhere username. (Also check the paths, in case you did not install PeARS-federated in your home directory.) You will also want to set your MAIL_DEFAULT_SENDER and MAIL_SERVER under 'configurations'.
+Then, open the *\_\_init\_\_.py* file and make sure to replace all instances of <your\_username> with your Python Anywhere username. (Also check the paths, in case you did not install PeARS-federated in your home directory.) You will also want to set your MAIL_DEFAULT_SENDER and MAIL_SERVER under 'configurations'. Finally, if you want your instance to be in another language than English, make sure to change the language code.
 
 * Write a little intro for your instance at *app/static/intro.txt*.
 
