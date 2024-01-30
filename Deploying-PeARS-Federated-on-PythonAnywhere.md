@@ -13,11 +13,11 @@ workon PeARS-federated
 pip install -r requirements.txt
 ```
 
-* Go the Web App tab and select 'add a new Web app' and follow instructions. If you already have a Web app running, you may need to use a subdomain to host your app, e.g. pears-<your username>.pythonanywhere.com. Select 'manual configuration' and python3.9 as options.
+* Go the Web App tab and select 'add a new Web app' and follow instructions. If you already have a Web app running, you may need to use a subdomain to host your app, e.g. pears-\<your username\>.pythonanywhere.com. Select 'manual configuration' and python3.9 as options.
 
-* Under the heading 'Code', enter the path to your web app source code as required. If you installed PeARS-federated in your home directory, it will be something like */home/<your username>/PeARS-federated/.
+* Under the heading 'Code', enter the path to your web app source code as required. If you installed PeARS-federated in your home directory, it will be something like */home/\<your username\>/PeARS-federated/*.
 
-* Edit your wsgi file. It should be something like this:
+* Still under the heading 'Code', edit your wsgi file. You should delete the whole content of the file and replace it with something like this:
 
 ```
 import sys
@@ -35,11 +35,11 @@ from app import app as application
 ```
 * Under 'Virtualenvs', link to your virtualenv. The path should be similar to */home/<your_username>/.virtualenvs/PeARS-federated* if you used the *mkvirtualenv* method we showed above.
 
-* Edit the section 'Static files'. You should add a URL */static/* and link it to your static directory, which will be something like */home/<your\_username>/PeARS-lite/app/static/*.
+* Edit the section 'Static files'. You should add a URL */static/* and link it to your static directory, which will be something like */home/<your\_username>/PeARS-federated/app/static/*.
 
-* We recommend to force https for your app by activating the relevant option at the bottom of the Web app page.
+* We recommend to force https for your app by activating the relevant option at the bottom of the Web app page. Note that if you have your own domain name, you will also need to choose a relevant option under 'HTTPS certificate'.
 
-* Let's now switch to your files, which you need to edit to configure your app. The first step is done in the .env file in your application's top directory. Fill in all required fields.
+* Let's now go back to the top of the page and select 'Files' from the top menu. which you need to edit to configure your app. The first step is done in the .env file in your application's top directory. Fill in all required fields.
 
 * A couple of changes will also be needed to your *app/\_\_init\_\_.py* file, to make your paths compatible with the PythonAnywhere setup. We provide an alternative *app/\_\_init\_\_.py* template which you can use for deployment, under *app/\_\_init_for_pythonanywhere\_\_.py*. You should override the content into the original *app/\_\_init\_\_.py*: 
 
