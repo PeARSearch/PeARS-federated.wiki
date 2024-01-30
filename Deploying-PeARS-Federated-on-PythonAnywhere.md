@@ -31,7 +31,7 @@ import sys
 import os
 from dotenv import load_dotenv
 
-path = '<path to your installation directory>'
+path = '<path to your installation directory, including last slash!>'
 if path not in sys.path:
     sys.path.append(path)
 
