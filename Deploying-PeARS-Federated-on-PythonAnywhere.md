@@ -1,4 +1,4 @@
-* Clone the repository in your pythonanywhere space:
+* Clone the repository in your pythonanywhere bash terminal:
 
 ```
 git clone https://github.com/PeARSearch/PeARS-federated.git  
@@ -39,7 +39,7 @@ from app import app as application
 
 * We recommend to force https for your app by activating the relevant option at the bottom of the Web app page. Note that if you have your own domain name, you will also need to choose a relevant option under 'HTTPS certificate'.
 
-* Let's now go back to the top of the page and select 'Files' from the top menu. which you need to edit to configure your app. The first step is done in the .env file in your application's top directory. Fill in all required fields.
+* Let's now go to the top of the page and select 'Files' from the top menu. Navigate to the top directory of your installation and click on the *.env* file to edit it. Your *.env* contains all your 'secrets' for the application, so make sure to never push it to a publicly available repository. You will need to complete all fields, including new secret keys for your application, email address and email passwords.
 
 * A couple of changes will also be needed to your *app/\_\_init\_\_.py* file, to make your paths compatible with the PythonAnywhere setup. We provide an alternative *app/\_\_init\_\_.py* template which you can use for deployment, under *app/\_\_init_for_pythonanywhere\_\_.py*. You should override the content into the original *app/\_\_init\_\_.py*: 
 
