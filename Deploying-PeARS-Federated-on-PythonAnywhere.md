@@ -44,7 +44,7 @@ from app import app as application
 
 * Edit the section 'Static files'. You should add a URL */static/* and link it to your static directory, which will be something like */home/<your\_username>/PeARS-federated/app/static/*.
 
-* We recommend to force https for your app by activating the relevant option at the bottom of the Web app page. Note that if you have your own domain name, you will also need to choose a relevant option under 'HTTPS certificate'.
+* We recommend to force https for your app by activating the relevant option at the bottom of the Web app page. 
 
 * Let's now go to the top of the page and select 'Files' from the top menu. Navigate to the top directory of your installation and click on the *.env* file to edit it. Your *.env* contains all your 'secrets' for the application, so make sure to never push it to a publicly available repository. You will need to complete all fields, including new secret keys for your application, email address and email passwords.
 
@@ -62,3 +62,15 @@ from app import app as application
 flask admin <your chosen username>
 ```
 This step will allow you to access the database admin tab in the PeARS application.
+
+## If you have your own domain name...
+
+You need to follow some extra steps. 
+
+* In the Web tab, rename the application to your domain name. A message will appears saying that you have not set up a CNAME. Copy the CNAME given by PythonAnywhere (something starting with 'webapp' followed by a number), and head over to your domain provider.
+
+* Find the DNS configuration in the interface of your domain provider and change your CNAME to the one you have just copied. Make sure to add a dot (.) at the end of the name you pasted in.
+
+* If you provider allows you to set up a bare domain, add a forwarding option from the bare domain (without 'www') to the www domain.
+
+* Finally, go back to the Web tab of PythonAnywhere and set up HTTPS: Under 'Security, HTTPS certificate', choose 'Auto-renewed Let's Encrypt certificate' (unless you have your own certificate). And enable the 'Force HTTPS' option.
