@@ -59,7 +59,7 @@ from app import app as application
 * Finally, set yourself as admin for this instance. From the Command Line Interface, do:
 
 ```
-flask admin <your chosen username>
+flask setadmin <your chosen username>
 ```
 This step will allow you to access the database admin tab in the PeARS application.
 
