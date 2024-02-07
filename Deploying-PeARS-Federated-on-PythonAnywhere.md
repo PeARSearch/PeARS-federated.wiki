@@ -13,6 +13,12 @@ workon PeARS-federated
 pip install -r requirements.txt
 ```
 
+* While you're at it, move the template *.env-template* file to its rightful location. You will edit it later:
+
+```
+mv .env-template .env
+```
+
 * Some changes will be needed to your *app/\_\_init\_\_.py* file, to make your paths compatible with the PythonAnywhere setup. We provide an alternative *app/\_\_init\_\_.py* template which you can use for deployment, under *app/\_\_init_for_pythonanywhere\_\_.py*. You should override the content into the original *app/\_\_init\_\_.py* like so: 
 
 ```
@@ -48,7 +54,7 @@ from app import app as application
 
 * Let's now go to the top of the page and select 'Files' from the top menu. Navigate to the top directory of your installation and click on the *.env* file to edit it. Your *.env* contains all your 'secrets' for the application, so make sure to never push it to a publicly available repository. You will need to complete all fields, including new secret keys for your application, email address and email passwords.
 
-* Then, open the *app/\_\_init\_\_.py* file and make sure to replace all instances of <your\_username> with your Python Anywhere username. (Also check the paths, in case you did not install PeARS-federated in your home directory.) You will also want to set your MAIL_DEFAULT_SENDER and MAIL_SERVER under 'configurations'. Finally, if you want your instance to be in another language than English, make sure to change the language code.
+* Optional: should you have installed PeARS in another directory than */home/<your\_username>/PeARS-federated/*, change your paths in open the *app/\_\_init\_\_.py*.
 
 * Write a little intro for your instance at *app/static/intro.txt*.
 
